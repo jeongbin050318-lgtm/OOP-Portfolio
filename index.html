@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jeongbin Lee — Computer Engineering Portfolio">
+  <title>JEONGBIN LEE — OOP Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">JB<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">ABOUT</a><a href="#work">PROJECTS</a><a href="#contact">CONTACT</a>
+    </nav>
+    <span class="top-note">OOP PORTFOLIO / 2026</span>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">INDEPENDENT PORTFOLIO / COMPUTER ENGINEERING</p>
+      <h1>JEONGBIN<br>LEE<span>.</span></h1>
+      <div class="hero-bottom">
+        <p>Computer Engineering Student<br>at Hankuk University of Foreign Studies.</p>
+        <p class="hero-index">SEOUL, SOUTH KOREA<br>SECOND YEAR — 2026</p>
+      </div>
+    </section>
+
+    <section class="intro section-grid" id="about">
+      <p class="section-label">01 / PROFILE</p>
+      <div>
+        <h2>THINK.<br>BUILD.<br>EXPLORE.</h2>
+        <p class="body-copy">I am a second-year Computer Engineering student at Hankuk University of Foreign Studies, interested in programming, data structures, algorithms, and computer systems.</p>
+      </div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="section-heading">
+        <p class="section-label">02 / SELECTED WORK</p>
+        <h2>PROJECTS &<br>EXPLORATION<span>.</span></h2>
+        <p class="body-copy heading-copy">A structured collection of academic work and independent exploration. Search, filter, and sort the entries below.</p>
+      </div>
+
+      <div class="toolbar" aria-label="Project controls">
+        <label class="search-wrap">
+          <span class="control-label">SEARCH</span>
+          <input id="project-search" type="search" placeholder="Title, description, or tag..." autocomplete="off">
+        </label>
+        <label>
+          <span class="control-label">CATEGORY</span>
+          <select id="category-filter"><option value="all">ALL CATEGORIES</option></select>
+        </label>
+        <label>
+          <span class="control-label">SORT</span>
+          <select id="sort-order">
+            <option value="newest">NEWEST FIRST</option>
+            <option value="oldest">OLDEST FIRST</option>
+            <option value="title">TITLE A–Z</option>
+          </select>
+        </label>
+        <button id="reset-filters" class="reset-button" type="button">RESET ↺</button>
+      </div>
+
+      <div class="result-line">
+        <span id="result-count" aria-live="polite">0 PROJECTS</span>
+        <span id="filter-status">SHOWING ALL ENTRIES</span>
+      </div>
+      <div id="project-list" class="project-grid" aria-live="polite"></div>
+      <p id="empty-state" class="empty-state" hidden>No projects match your search. Try another keyword or reset the filters.</p>
+    </section>
+
+    <section class="design-note section-grid">
+      <p class="section-label">03 / SYSTEM NOTE</p>
+      <div>
+        <h2>CONTENT AS<br>OBJECTS<span>.</span></h2>
+        <p class="body-copy">Each project is represented by an object that owns its information and validation rules. A repository manages the collection, a filter applies search conditions, and a renderer turns the result into interface elements.</p>
+      </div>
+    </section>
+
+    <section class="contact section-grid" id="contact">
+      <p class="section-label">04 / GET IN TOUCH</p>
+      <div>
+        <h2>LET'S<br>CONNECT<span>.</span></h2>
+        <a class="contact-link" href="https://github.com/jeongbin050318-lgtm" target="_blank" rel="noopener">VISIT MY GITHUB ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>JEONGBIN LEE / COMPUTER ENGINEERING</span><span>OBJECT-ORIENTED PORTFOLIO / 2026</span></footer>
+</body>
+</html>
